@@ -364,7 +364,9 @@ nav {
 
     .gallery {
         grid-template-columns: repeat(2, 1fr);
+        
     }
+
 
     .container {
         width: 100%;
@@ -386,5 +388,64 @@ and (max-width: 900px) {
     .container {
         width: 95%;
         margin: auto;
+    }
+}
+
+.gallery-section {
+    padding: 30px 15px;
+    text-align: center;
+    background: #080808;
+    color: white;
+}
+
+.gallery-section h2 {
+    color: gold;
+    font-size: 28px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    max-width: 1100px;
+    margin: 25px auto;
+}
+
+.gallery img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.4s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 20px #d4af37;
+}
+
+/* PHONE DESIGN */
+@media screen and (max-width: 600px) {
+
+    .gallery-section {
+        padding: 25px 12px;
+    }
+
+    .gallery-section h2 {
+        font-size: 24px;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .gallery img {
+        height: 160px;
+        border-radius: 12px;
+    }
+
+    .gallery img:hover {
+        transform: scale(1.02);
     }
 }
