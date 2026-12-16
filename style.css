@@ -448,4 +448,11 @@ and (max-width: 900px) {
     .gallery img:hover {
         transform: scale(1.02);
     }
+    .gallary{
+        display: flex;
+        justify-content: center;
+        overflow: hidden;
+        padding: 30px;
+        flex-direction:row;
+    }
 }
