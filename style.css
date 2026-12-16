@@ -195,6 +195,7 @@ footer{
   .gallary{
     display: flex;
     justify-content: center;
+    flex-direction:column;
    overflow: hidden;
     padding: 30px;
   }
@@ -335,80 +336,14 @@ nav {
 
 /* PHONE SCREEN */
 
-@media screen and (max-width: 600px) {
 
-    body {
-        font-size: 15px;
-    }
-
-    nav {
-        gap: 12px;
-        padding: 12px 5px;
-    }
-
-    nav a {
-        font-size: 14px;
-    }
-
-    h1 {
-        font-size: 27px;
-    }
-
-    h2 {
-        font-size: 22px;
-    }
-
-    section {
-        padding: 15px;
-    }
-
-    .gallery {
-        grid-template-columns: repeat(2, 1fr);
-        
-    }
-
-
-    .container {
-        width: 100%;
-        padding: 10px;
-    }
-
-    input,
-    textarea,
-    button {
-        max-width: 100%;
-    }
-}
-
-/* TABLET SCREEN */
-
-@media screen and (min-width: 601px)
-and (max-width: 900px) {
-
-    .container {
-        width: 95%;
-        margin: auto;
-    }
-}
-
-.gallery-section {
-    padding: 30px 15px;
-    text-align: center;
-    background: #080808;
-    color: white;
-}
-
-.gallery-section h2 {
-    color: gold;
-    font-size: 28px;
-}
+/* GALLERY DESIGN */
 
 .gallery {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 15px;
-    max-width: 1100px;
-    margin: 25px auto;
+    padding: 15px;
 }
 
 .gallery img {
@@ -416,42 +351,180 @@ and (max-width: 900px) {
     height: 230px;
     object-fit: cover;
     border-radius: 15px;
-    transition: 0.4s ease;
+    border: 1px solid gold;
+    transition: 0.4s;
 }
 
 .gallery img:hover {
     transform: scale(1.05);
-    box-shadow: 0 5px 20px #d4af37;
+    box-shadow: 0 0 15px gold;
 }
 
-/* PHONE DESIGN */
+/* PHONE SCREEN */
+
 @media screen and (max-width: 600px) {
-
-    .gallery-section {
-        padding: 25px 12px;
-    }
-
-    .gallery-section h2 {
-        font-size: 24px;
-    }
 
     .gallery {
         grid-template-columns: repeat(2, 1fr);
         gap: 10px;
+        padding: 10px;
     }
 
     .gallery img {
-        height: 100px;
-        width: 100%;
-        object-fit: contain;
+        height: 160px;
         border-radius: 12px;
+    }
+
+}
+
+/* =================================
+   MOBILE RESPONSIVE WEBSITE
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* PHONE SCREEN */
+
+@media screen and (max-width: 600px) {
+
+    /* NAVIGATION */
+
+    nav {
+        width: 100%;
         display: flex;
         flex-direction: column;
         
+        justify-content: center;
+        gap: 15px;
+        padding: 15px 8px;
+       
     }
 
-    .gallery img:hover {
-        transform: scale(1.02);
+    nav a {
+        font-size: 14px;
     }
-    
+
+    /* HEADINGS */
+
+    h1 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    h2 {
+        font-size: 23px;
+        text-align: center;
+    }
+
+    h3 {
+        font-size: 19px;
+    }
+
+    p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    /* CONTAINERS */
+
+    .container,
+    .content {
+        width: 100%;
+        max-width: 100%;
+        padding: 12px;
+        margin: auto;
+    }
+
+    /* IMAGES */
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* GALLERY */
+
+    .gallery {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .gallery img {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+        border-radius: 12px;
+    }
+
+    /* BUTTONS */
+
+    button {
+        padding: 12px 20px;
+        font-size: 15px;
+        border-radius: 8px;
+    }
+
+    /* FORMS */
+
+    form {
+        width: 100%;
+        padding: 15px;
+    }
+
+    input,
+    textarea,
+    select {
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 12px;
+        font-size: 15px;
+    }
+
+    /* FOOTER */
+
+    footer {
+        width: 100%;
+        padding: 25px 15px;
+        text-align: center;
+    }
+
+    /* VIDEO */
+
+    video {
+        width: 100%;
+        height: auto;
+    }
+
+}
+
+/* TABLET SCREEN */
+
+@media screen and (min-width: 601px)
+and (max-width: 900px) {
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .container {
+        width: 95%;
+        margin: auto;
+    }
+
 }
