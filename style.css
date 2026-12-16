@@ -321,7 +321,7 @@ button:hover {
         width: 100%;
         flex-direction: row;
         justify-content: space-between;
-        gap: 15px;
+        gap: 5px;
         padding: 5px;
     }
 
@@ -355,7 +355,7 @@ button:hover {
         object-fit: cover;
         border-radius: 12px;
         display: flex;
-        flex-direction: row;
+        flex-direction: column;
     }
 
 
