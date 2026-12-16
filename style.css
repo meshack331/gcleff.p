@@ -354,12 +354,29 @@ button:hover {
         height:180px;
         object-fit: cover;
         border-radius: 12px;
+        display: flex;
+        flex-direction: row;
     }
+
+
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+        padding: 8px;
+    }
+
+    .gallery img {
+        height: 140px;
+    }
+
+}
+
 
     button {
         max-width: 100%;
     }
-}
+
 
 /* TABLETS */
 @media screen and (min-width: 601px) 
