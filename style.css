@@ -7,6 +7,9 @@ body{
     align-content: center;
      
 }
+
+    
+
 nav{
     display: flex;
     flex-direction: row;
@@ -43,15 +46,15 @@ input, select {
 
 }
 button {
-    background-color: gold;
-    align-items: center;
-    width: 10%;
-    margin-top: 20px;
+    background:
+     linear-gradient(to top black,goldenrod);
+    padding: 15px;
     border: none;
     cursor: pointer;
     border-radius: 10px;
-    display: flex;
-    justify-content: space-around;
+}
+button :active{
+    color: white;
 }
 ul li {
     display: flex;
@@ -82,7 +85,7 @@ ol li{
 .span{
     text-decoration: none;
     color: gold;
-    background-color: black;
+    /* background-color: black; */
 
 }
 .img{
@@ -97,9 +100,8 @@ img{
 .bt{
     background-color:none;
 }
-button :hover{
-    background: linear-gradient(gold,black);
-}
+
+
 img :hover{
     box-shadow: 0px 3px 30px;
 }
@@ -126,5 +128,225 @@ strong{
     border-radius: 20px;
     background-color: black;
     color: gold;
+    text-align: center;
+}
+nav h2{
+    color: black;
+}
+nav a{
+    color: black;
+    margin: 20px;
+    text-decoration: none;
+}
+.hero{
+    background-color: #222;
+    padding: 80px 20px;
+    text-align: center;
+}
+.hero h1{
+    font-size: 40px;
+    color: goldenrod;
+    display: flex;
+    justify-content: space-between;
+   text-align: center;
+   
+}
 
+
+.about{
+    padding: 40px;
+    text-align: center;
+}
+.services{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #222;
+    padding: 40px;
+    border-radius: 10px;
+}
+.serce-text{
+    text-align: center;
+}
+.service-text h2{
+    color: goldenrod;
+    margin-bottom: 20px;
+
+}
+.service-text p{
+    line-height: 1.8;
+    margin-bottom:30px ;
+}
+.service-image img{
+    width: 220px;
+    border-radius: 15px;
+
+}
+h2{
+   color: goldenrod;
+    margin-bottom: 20px; 
+}
+footer{
+    color: #222;
+}
+  h1{
+    text-align: center;
+  }
+  .gallary{
+    display: flex;
+    justify-content: center;
+   overflow: hidden;
+    padding: 30px;
+  }
+  .gallary img{
+    width: 250px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: all 0.5s ease;
+    cursor: pointer;
+  }
+  .gallary img:hover{
+    transform: scale(1.12) translate(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0,5);
+  }
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #050505, #222);
+    font-family: Arial, sans-serif;
+    color: white;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 550px;
+    margin: auto;
+    background: #111;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
+}
+
+h1 {
+    text-align: center;
+    color: gold;
+    font-size: 27px;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 15px;
+}
+
+p {
+    text-align: center;
+    color: #aaa;
+    margin: 15px 0 25px;
+}
+
+label {
+    display: block;
+    margin: 15px 0 8px;
+    color: gold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #444;
+    border-radius: 8px;
+    background: #222;
+    color: white;
+    outline: none;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: gold;
+    box-shadow: 0 0 8px rgba(255,215,0,0.3);
+}
+
+textarea {
+    height: 110px;
+    resize: vertical;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    background: gold;
+    color: black;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+button:hover {
+    background: white;
+    transform: scale(1.03);
+    box-shadow: 0 0 15px gold;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}
+/* phone responce */
+/* PHONE RESPONSIVENESS */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        width: 100%;
+        margin: 0;
+        padding: 10px;
+    }
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .container {
+        width: 100%;
+    }
+
+    .gallery {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .gallery img {
+        width: 100%;
+        height: 180px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+}
+img {
+    max-width: 100%;
+    height: auto;
 }
