@@ -21,6 +21,9 @@ nav{
     border-radius: 10px;
     align-items: center;
 }
+p{ 
+    color: white;
+}
 body{
     display: flex;
     flex-direction: column;
@@ -106,10 +109,14 @@ img :hover{
     box-shadow: 0px 3px 30px;
 }
 .call{
-    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNicFmfPRR_q-LpWNtXD45RHPjxWzfkkuX5SK0ByRdVQ&s=10)
-    
+  background: linear-gradient(to right black ,gold);
+  color:white;
     
 
+}
+p{
+     color:white;
+     
 }
 strong{
     color: gold;
@@ -192,26 +199,67 @@ footer{
   h1{
     text-align: center;
   }
-  .gallary{
-    display: flex;
-    justify-content: center;
-    flex-direction:column;
-   overflow: hidden;
-    padding: 30px;
+  
+  /* Gclef gallery */
+  .gallery-section{
+    padding: 50px,6%;
+    text-align: center;
+    background: #11111f;
+    color: white;
   }
-  .gallary img{
-    width: 250px;
-    height: 320px;
-    object-fit: cover;
+  .gallery-section h1{
+    color: gold;
+    font-size: 32px;
+    margin-bottom: 10px;
+  }
+  .gallery-section p{
+    color: #ccc;
+    margin-bottom: 35px;
+  }
+  .gallery-container{
+         display: grid;
+         grid-template-columns: repeat(3 ,1fr);
+         gap: 25px;
+  }
+  .gallery-card{
+    background: #202033;
     border-radius: 15px;
-    transition: all 0.5s ease;
-    cursor: pointer;
+    overflow: hidden;
+    transition: 0.4 ease;
+    text-align: left;
   }
-  .gallary img:hover{
-    transform: scale(1.12) translate(-10px);
-    box-shadow: 0 10px 25px rgba(0,0,0,0,5);
+  .gallery-card:hover img{
+      transform: scale(1.06);
   }
+  .card-info{
+    padding: 18px;
+  }
+  .card-info h3{
+    color: gold;
+    margin-bottom: 8px;
+  }
+  .card-info p{
+    color: #ccc;
+     margin: 0;
+     line-height: 1.5;
+  }
+  /* phone */
+    @media screen {
+        .gallery-container{
+            grid-template-columns: 1fr;
 
+        }
+        .gallery-section{
+            padding: 35px 15px;
+
+        }
+        .gallery-section h1{
+            font-size: 25px;
+        }
+        .gallery-card img{
+            height: 220px;
+        }
+    }
 * {
     margin: 0;
     padding: 0;
